@@ -1,0 +1,117 @@
+{
+ "work": [
+  {
+   "title_en": "Diabetes and kidney risk",
+   "title_bn": "ডায়াবেটিস থেকে কিডনির ঝুঁকি",
+   "client": "Dr. Mainuddin Ahmed",
+   "cat": "education",
+   "type": "16:9",
+   "image": "assets/img/w-mainuddin-diabetes.jpg",
+   "url": "https://ouproduction.pages.dev/#work"
+  },
+  {
+   "title_en": "Kyrle disease explained",
+   "title_bn": "Kyrle Disease: ত্বকে শক্ত গুটি",
+   "client": "Dr. Ziban Krisna Ray",
+   "cat": "education",
+   "type": "9:16",
+   "image": "assets/img/w-ziban-kyrle.jpg",
+   "url": "https://ouproduction.pages.dev/#work"
+  },
+  {
+   "title_en": "Wahi International School introduction",
+   "title_bn": "Wahi International School পরিচিতি",
+   "client": "Wahi International School",
+   "cat": "promo",
+   "type": "16:9",
+   "image": "assets/img/w-wins-intro.jpg",
+   "url": "https://ouproduction.pages.dev/#work"
+  },
+  {
+   "title_en": "WInS Weekly News",
+   "title_bn": "WInS Weekly News",
+   "client": "Wahi International School",
+   "cat": "education",
+   "type": "16:9",
+   "image": "assets/img/w-weekly-news.jpg",
+   "url": "https://ouproduction.pages.dev/#work"
+  },
+  {
+   "title_en": "Morning shift or day shift?",
+   "title_bn": "Morning Shift নাকি Day Shift?",
+   "client": "Wahi International School",
+   "cat": "promo",
+   "type": "16:9",
+   "image": "assets/img/w-day-shift.jpg",
+   "url": "https://ouproduction.pages.dev/#work"
+  },
+  {
+   "title_en": "Using an inhaler correctly",
+   "title_bn": "ইনহেলার ব্যবহারের সঠিক নিয়ম",
+   "client": "Dr. Mainuddin Ahmed",
+   "cat": "education",
+   "type": "16:9",
+   "image": "assets/img/w-inhaler.jpg",
+   "url": "https://www.facebook.com/share/v/1DN6zn39n2/"
+  },
+  {
+   "title_en": "Teacher profile poster",
+   "title_bn": "শিক্ষক প্রোফাইল পোস্টার",
+   "client": "Wahi International School",
+   "cat": "design",
+   "type": "Poster",
+   "image": "assets/img/design-teacher-poster.jpg",
+   "url": ""
+  },
+  {
+   "title_en": "Spoken English practice sheets",
+   "title_bn": "স্পোকেন ইংলিশ প্র্যাকটিস শিট",
+   "client": "Holy Cross English Institute",
+   "cat": "design",
+   "type": "Print",
+   "image": "assets/img/design-sheet.jpg",
+   "url": "https://bromark-hcei.pages.dev/#sheets"
+  },
+  {
+   "title_en": "Tense worksheets",
+   "title_bn": "টেন্স ওয়ার্কশিট",
+   "client": "Holy Cross English Institute",
+   "cat": "design",
+   "type": "Print",
+   "image": "assets/img/design-tense.jpg",
+   "url": "https://bromark-hcei.pages.dev/#sheets"
+  },
+  {
+   "title_en": "Documentary (coming soon)",
+   "title_bn": "ডকুমেন্টারি (শীঘ্রই)",
+   "client": "",
+   "cat": "documentary",
+   "type": "",
+   "image": "",
+   "url": ""
+  }
+ ],
+ "websites": [
+  {
+   "title": "Holy Cross English Institute",
+   "desc_en": "Bilingual site for Bro. Mark's spoken English institute: courses, downloadable practice sheets, batch gallery, videos and student login.",
+   "desc_bn": "ব্রাদার মার্কের স্পোকেন ইংলিশ ইনস্টিটিউটের দুই ভাষার সাইট: কোর্স, প্র্যাকটিস শিট ডাউনলোড, ব্যাচের গ্যালারি, ভিডিও আর স্টুডেন্ট লগইন।",
+   "url": "https://bromark-hcei.pages.dev",
+   "image": "assets/img/w-site-bromark.jpg"
+  },
+  {
+   "title": "Dr. Ziban Krisna Ray",
+   "desc_en": "Website for a dermatologist: profile, chambers, schedule and appointment requests, on his own domain.",
+   "desc_bn": "চর্মরোগ বিশেষজ্ঞের ওয়েবসাইট: প্রোফাইল, চেম্বার, সময়সূচি আর অ্যাপয়েন্টমেন্ট, নিজস্ব ডোমেইনে।",
+   "url": "https://drzibankrisnaray.com",
+   "image": "assets/img/w-site-ziban.jpg"
+  },
+  {
+   "title": "OU Production House",
+   "desc_en": "Portfolio of my video production house, with videos that play on the site and a login to add new work.",
+   "desc_bn": "আমার ভিডিও প্রোডাকশন হাউসের পোর্টফোলিও: সাইটেই ভিডিও চলে, লগইন করে নতুন কাজ যোগ করা যায়।",
+   "url": "https://ouproduction.pages.dev",
+   "image": "assets/img/w-site-ou.jpg"
+  }
+ ]
+}
