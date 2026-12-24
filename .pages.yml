@@ -1,0 +1,32 @@
+media:
+  input: assets/img
+  output: assets/img
+content:
+  - name: site
+    label: "আমার সাইট"
+    type: file
+    path: content/site.json
+    format: json
+    fields:
+      - name: work
+        label: "কাজের নমুনা (ভিডিও ও ডিজাইন)"
+        type: object
+        list: true
+        fields:
+          - { name: title_en, label: "শিরোনাম (English)", type: string, required: true }
+          - { name: title_bn, label: "শিরোনাম (বাংলা)", type: string }
+          - { name: client, label: "ক্লায়েন্ট", type: string }
+          - { name: cat, label: "ক্যাটাগরি", type: select, options: { values: [education, promo, documentary, design] } }
+          - { name: type, label: "ধরন (16:9, 9:16, Poster...)", type: string }
+          - { name: image, label: "ছবি", type: image }
+          - { name: url, label: "লিংক (YouTube/Facebook/অন্য)", type: string }
+      - name: websites
+        label: "আমার তৈরি ওয়েবসাইট"
+        type: object
+        list: true
+        fields:
+          - { name: title, label: "নাম", type: string, required: true }
+          - { name: desc_en, label: "বিবরণ (English)", type: text }
+          - { name: desc_bn, label: "বিবরণ (বাংলা)", type: text }
+          - { name: url, label: "সাইটের লিংক", type: string, required: true }
+          - { name: image, label: "স্ক্রিনশট", type: image }
